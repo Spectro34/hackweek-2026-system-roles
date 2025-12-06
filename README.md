@@ -36,3 +36,10 @@
 - **Fork**: [Spectro34/ansible-kea-dhcp](https://github.com/Spectro34/ansible-kea-dhcp/tree/master)
 - **SLES 16**: Compatible works on SLES 16
 - **Changes**: Adds SLES and openSUSE support using `kea` package. Configures service names to match SLES conventions (kea-dhcp4, kea-dhcp-ddns, kea-dhcp6). Includes SLES-specific package installation task and updates metadata. Tested on SLES 16 [pr](https://github.com/mrlesmithjr/ansible-kea-dhcp/pull/12)
+
+### BIND
+
+- **Upstream**: [ansible-role-bind](https://galaxy.ansible.com/ui/standalone/roles/bertvv/bind/)
+- **Fork**: [Spectro34/ansible-role-bind](https://github.com/Spectro34/ansible-role-bind)
+- **SLES 16**: Compatible works on SLES 16
+- **Changes**: Adds SLES and openSUSE support to the role, includes SLES specific vars. All role features were tested on SLES16 [pr](https://github.com/bertvv/ansible-role-bind/pull/224)
