@@ -29,3 +29,10 @@
 - **Fork**: [Spectro34/ansible-role-samba](https://github.com/Spectro34/ansible-role-samba/tree/master)
 - **SLES 16**: Compatible works on SLES 16
 - **Changes**: Adds SLE and openSUSE support by adding SUSE package installation task and creating a SUSE.yml with daemon name. Tested on SLE16 [pr](https://github.com/geerlingguy/ansible-role-samba/pull/15)
+
+### Kea DHCP
+
+- **Upstream**: [ansible-kea-dhcp](https://galaxy.ansible.com/ui/standalone/roles/mrlesmithjr/kea-dhcp/)
+- **Fork**: [Spectro34/ansible-kea-dhcp](https://github.com/Spectro34/ansible-kea-dhcp/tree/master)
+- **SLES 16**: Compatible works on SLES 16
+- **Changes**: Adds SLES and openSUSE support using `kea` package. Configures service names to match SLES conventions (kea-dhcp4, kea-dhcp-ddns, kea-dhcp6). Includes SLES-specific package installation task and updates metadata. Tested on SLES 16 [pr](https://github.com/mrlesmithjr/ansible-kea-dhcp/pull/12)
