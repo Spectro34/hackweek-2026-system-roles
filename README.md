@@ -43,3 +43,17 @@
 - **Fork**: [Spectro34/ansible-role-bind](https://github.com/Spectro34/ansible-role-bind)
 - **SLES 16**: Compatible works on SLES 16
 - **Changes**: Adds SLES and openSUSE support to the role, includes SLES specific vars. All role features were tested on SLES16 [pr](https://github.com/bertvv/ansible-role-bind/pull/224)
+
+### kdump
+
+- **Upstream**: [linux-system-roles/kdump](https://github.com/linux-system-roles/kdump/tree/main)
+- **Fork**: [Spectro34/kdump](https://github.com/Spectro34/kdump/tree/main)
+- **SLES 16**: Compatible works on SLES 16
+- **Changes**: Adds SLE16+ and openSUSE support. Introduces SUSE-specific variables for packages, config file, and service name. Uses `kdumptool commandline -u` instead of grubby for crashkernel updates on SLES 16+. Ensures kdump service is only started when no reboot is required [pr](https://github.com/linux-system-roles/kdump/pull/267)
+
+### Snapper
+
+- **Upstream**: [aisbergg/ansible-role-snapper](https://github.com/aisbergg/ansible-role-snapper)
+- **Fork**: [Spectro34/ansible-role-snapper](https://github.com/Spectro34/ansible-role-snapper)
+- **SLES 16**: Compatible works on SLES 16
+- **Changes**: Enhanced with additional snapshot management features for SLES 16+ and openSUSE systems. Adds SUSE-specific package and service configurations. Role now supports advanced snapshot operations including rollbacks, comparisons, and hooks on SLES 16+ [commit](https://github.com/aisbergg/ansible-role-snapper/commit/4c1642e52bccf51f0e7dbed929bcdab7380d8153)
