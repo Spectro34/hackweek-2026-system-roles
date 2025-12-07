@@ -57,3 +57,10 @@
 - **Fork**: [Spectro34/ansible-role-snapper](https://github.com/Spectro34/ansible-role-snapper)
 - **SLES 16**: Compatible works on SLES 16
 - **Changes**: Enhanced with additional snapshot management features for SLES 16+ and openSUSE systems. Adds SUSE-specific package and service configurations. Role now supports advanced snapshot operations including rollbacks, comparisons, and hooks on SLES 16+ [commit](https://github.com/aisbergg/ansible-role-snapper/commit/4c1642e52bccf51f0e7dbed929bcdab7380d8153)
+
+### tftpd
+
+- **Upstream**: [ansible-role-tftpd](https://galaxy.ansible.com/ui/standalone/roles/robertdebock/tftpd/)
+- **Fork**: [Spectro34/ansible-role-tftpd](https://github.com/Spectro34/ansible-role-tftpd)
+- **SLES 16**: Compatible works on SLES 16
+- **Changes**: Tested and confirmed to work on SLES 16. Role installs and configures TFTP server with compatibility for SLES 16 systems
